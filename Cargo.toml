@@ -1,0 +1,10 @@
+[package]
+name = "slaimg"
+version = "0.1.0"
+edition = "2024"
+description = "Formato de imagem binário didático criado para o artigo do slaureano.com.br"
+
+[dependencies]
+crc32fast = "1.5"
+minifb = "0.28"
+
